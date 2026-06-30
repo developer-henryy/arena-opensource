@@ -1,0 +1,16 @@
+typer
+fabric
+boto3
+rich
+python-dotenv
+pyyaml
+numpy <2.0
+pandas
+matplotlib
+huggingface_hub
+datasets
+openai
+tiktoken
+wandb
+torch
+mistral-inference
